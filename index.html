@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Midterm Challenge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <header class="navbar desktop-only">
+    <a href="#top" class="logo">
+      <svg width="100" height="100" viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="40" fill="#OOO"/>
+        <text x="50%" y="55%" font-size="20" text-anchor="middle" fill="#fff">GAZA</text>
+      </svg>
+    </a>
+    <nav class="nav-links">
+      <a href="#top">Top</a>
+      <a href="#intro">Introduction</a>
+      <a href="#palestine">Palestine</a>
+      <a href="#contact">Contact</a>
+      <a href="#bottom">Bottom</a>
+    </nav>
+  </header>
+
+ 
+  <nav class="tabbar tablet-only">
+    <a href="#intro">Intro</a>
+    <a href="#palestine">Palestine</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+
+  <input type="checkbox" id="menu-toggle" class="menu-toggle mobile-only">
+  <label for="menu-toggle" class="hamburger mobile-only">☰</label>
+  <nav class="mobile-menu mobile-only">
+    <a href="#top">Top</a>
+    <a href="#intro">Introduction</a>
+    <a href="#palestine">Palestine</a>
+    <a href="#contact">Contact</a>
+    <a href="#bottom">Bottom</a>
+  </nav>
+
+  
+  <section id="intro" class="hero">
+    <h1>Build Your Mindset</h1>
+    <p>This section covers half of laptop screen height.</p>
+  </section>
+
+
+  <section id="palestine" class="cards">
+    <h2>Palestine Governorates</h2>
+    <div class="card-grid">
+      <div class="card">
+        <img src="images/bethlehem.jpg" alt="Bethlehem">
+        <h3>Bethlehem</h3>
+        <p>Historic city with cultural importance.</p>
+      </div>
+      <div class="card">
+        <img src="images/hebron.jpg" alt="Hebron">
+        <h3>Hebron</h3>
+        <p>City with rich history.</p>
+      </div>
+      <div class="card">
+        <img src="images/jenin.jpg" alt="Jenin">
+        <h3>Jenin</h3>
+        <p>Located in the northern West Bank.</p>
+      </div>
+      <div class="card">
+        <img src="images/jericho.jpg" alt="Jericho">
+        <h3>Jericho</h3>
+        <p>One of the oldest cities in the world.</p>
+      </div>
+      <div class="card">
+        <img src="images/nablus.jpg" alt="Nablus">
+        <h3>Nablus</h3>
+        <p>Famous for soap and olive oil.</p>
+      </div>
+      <div class="card">
+        <img src="images/qalqilya.jpg" alt="Qalqilya">
+        <h3>Qalqilya</h3>
+        <p>Border city in the West Bank.</p>
+      </div>
+      <div class="card">
+        <img src="images/quds.jpg" alt="Quds">
+        <h3>Quds (Jerusalem)</h3>
+        <p>Holy city for multiple religions.</p>
+      </div>
+      <div class="card">
+        <img src="images/ramallah.jpg" alt="Ramallah">
+        <h3>Ramallah</h3>
+        <p>Administrative center of Palestine.</p>
+      </div>
+      <div class="card">
+        <img src="images/deir-al-balah.jpg" alt="Deir al-Balah">
+        <h3>Deir al-Balah</h3>
+        <p>Located in central Gaza Strip.</p>
+      </div>
+      <div class="card">
+        <img src="images/gaza.jpg" alt="Gaza">
+        <h3>Gaza</h3>
+        <p>Largest city in Gaza Strip.</p>
+      </div>
+      <div class="card">
+        <img src="images/khan-yunis.jpg" alt="Khan Yunis">
+        <h3>Khan Yunis</h3>
+        <p>Southern Gaza governorate.</p>
+      </div>
+      <div class="card">
+        <img src="images/rafah.jpg" alt="Rafah">
+        <h3>Rafah</h3>
+        <p>Border city with Egypt.</p>
+      </div>
+      <div class="card">
+        <img src="images/tulkarm.jpg" alt="Tulkarm">
+        <h3>Tulkarm</h3>
+        <p>City in the West Bank.</p>
+      </div>
+      <div class="card">
+        <img src="images/tubas.jpg" alt="Tubas">
+        <h3>Tubas</h3>
+        <p>Located in the northeastern West Bank.</p>
+      </div>
+      <div class="card">
+        <img src="images/salfit.jpg" alt="Salfit">
+        <h3>Salfit</h3>
+        <p>Small governorate in the West Bank.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="contact" class="contact">
+    <center>
+    <h2>Contact Me</h2> 
+    </center>
+    <form>
+      <input type="text" name="name" placeholder="Name" required>
+      <input type="text" name="subject" placeholder="Subject" required>
+      <input type="tel" name="phone" placeholder="Phone" pattern="[0-9]+" required>
+      <input type="email" name="email" placeholder="Email (@ftu.ac.th)" pattern="[A-Za-z0-9._%+-]+@ftu\.ac\.th" required>
+      <input type="password" name="secret" placeholder="Secret Word" 
+             pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z0-9]).{8,}" required>
+      <textarea name="message" placeholder="Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  
+  <footer id="bottom">
+    <p>&copy; FROM RIVER TO THE SEA PALESTINE WILL BE FREE 🇵🇸 </p>
+  </footer>
+
+  
+  <a href="#top" class="go-top">▲</a>
+
+</body>
+</html>
