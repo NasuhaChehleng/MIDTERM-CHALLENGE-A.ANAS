@@ -203,62 +203,9 @@ footer {
     color: white;
 }
 
-/* ---------- GO TO TOP ---------- */
-.go-top {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    background: #ffffff;
-    color: rgb(71, 10, 10);
-    padding: 10px 15px;
-    border-radius: 50%;
-    text-decoration: none;
-    font-size: 18px;
-    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
-    transition: background 0.3s;
-}
+/* Go to top */
+.go-top { position:fixed; bottom:20px; right:20px; padding:10px; background:#e7e6e2; color:rgb(7, 6, 6); border:none; border-radius:5px; text-decoration:none; }
 
-/* ---------- RESPONSIVE ---------- */
-/* Hide by default */
-.desktop-only, .tablet-only, .mobile-only { display: none; }
-
-/* Desktop >=1024px */
-@media (min-width: 1024px) { .desktop-only { display: flex; } }
-
-/* Tablet 768px–1023px */
-@media (min-width: 768px) and (max-width: 1023px) { 
-    .tablet-only { display: flex; } 
-    .nav-links { display: none; }
-}
-
-/* Mobile <=767px */
-@media (max-width: 767px) {
-    .mobile-only { display: block; }
-    .tabbar { display: none; }
-    .hamburger { display: block; cursor: pointer; font-size: 28px; padding: 10px; color: white; background: #751818; }
-    .mobile-menu { display: none; flex-direction: column; background: #751818; padding: 10px; }
-    .menu-toggle:checked + .hamburger + .mobile-menu { display: flex; }
-}
-
-/* Cards grid responsive */
-@media (max-width: 1024px) { .card-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 768px) { .card-grid { grid-template-columns: 1fr; } }
-
-/* Laptop and bigger screens */
-@media (min-width: 1024px) {
-  .navbar { display: flex; }
-  .tab-bar, .hamburger { display: none; }
-}
-
-/* Tablet screens */
-@media (min-width: 768px) and (max-width: 1023px) {
-  .navbar { display: none; }
-  .tab-bar { display: flex; }
-  .hamburger { display: none; }
-}
-
-/* Smartphone screens */
-@media (max-width: 767px) {
-  .navbar, .tab-bar { display: none; }
-  .hamburger { display: block; }
-}
+/* Responsive */
+@media (max-width:1024px){ .nav-links{display:none;} .tabbar{display:flex;} }
+@media (max-width:768px){ .tabbar{display:none;} .hamburger{display:block;} }
